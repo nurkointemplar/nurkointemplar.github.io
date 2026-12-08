@@ -24,7 +24,7 @@
 | **Network** | Ethereum mainnet |
 | **Contract** | [`0xf4bc00fe433bc2561ab0fef1154e8420dd4377df`](https://etherscan.io/token/0xf4bc00fe433bc2561ab0fef1154e8420dd4377df) |
 | **Total supply** | 22,000,000,000 NUR |
-| **First burn** | 2,000,000,000 NUR on 31 December 2026 to `0x000000000000000000000000000000000000dEaD` |
+| **First burn** | About 4.06 billion NUR on 31 December 2026, destroyed with the contract's `burn` function: 2 billion from team wallets + about 2.06 billion lent under agreements that fell through and were never returned. Supply after the burn: about 17.94 billion |
 
 > ⚠️ **This is the only valid NUR contract.** Always check the address before any operation. The team will never ask for private keys, seed phrases or payments in private messages.
 
